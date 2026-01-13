@@ -31,6 +31,12 @@
         "projectId": "7d3baeab-ab52-4d4a-95ad-5e69137ac9fa"
       }
     },
-    "owner": "jhonfdev"
+    "owner": "jhonfdev",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7d3baeab-ab52-4d4a-95ad-5e69137ac9fa"
+    }
   }
 }

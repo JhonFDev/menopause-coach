@@ -1,10 +1,13 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 
+//mis imports
+import Navigation from './src/navigation/Navigation';
+
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Hola, Soy tu mentora de Menopausia</Text>
+      <Navigation />
       <StatusBar style="auto" />
     </View>
   );
