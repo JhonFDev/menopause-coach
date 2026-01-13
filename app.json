@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "menopausecoach-app",
-    "slug": "menopausecoach-app",
+    "slug": "menopause-coach",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +20,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.jhonfdev.menopausecoach"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7d3baeab-ab52-4d4a-95ad-5e69137ac9fa"
+      }
+    },
+    "owner": "jhonfdev"
   }
 }
